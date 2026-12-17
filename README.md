@@ -101,3 +101,7 @@ EAD-kalkidan-asdesach-ate-5481-16
 ## Security note
 
 The database password is **not** stored in the code or in this repository. It is read at run time from `config.properties`, which is listed in `.gitignore` and is never uploaded to GitHub. Only the template `config.properties.example` is included.
+## Lab 2: Spring Boot Actuator and Spring Boot Admin Server
+
+See [lab2-actuator-admin/README.md](lab2-actuator-admin/README.md).
+
