@@ -39,3 +39,6 @@ build/
 config.properties
 .idea/
 target/
+
+# Keep exam practice out of Git
+exam-practice/
