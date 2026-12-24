@@ -42,3 +42,7 @@ target/
 
 # Keep exam practice out of Git
 exam-practice/
+
+# Ignore unrelated nested assignment repositories
+/EAD-kalkidan-asdesach-ugr-5481-16/
+/enterprise/EAD-kalkidan-asdesach-ugr-5481-16/
